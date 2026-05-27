@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Lora", Georgia, Cambria, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-cream: #F9F7F2;
+  --color-brand-sand: #F1EDE4;
+  --color-brand-stone: #E6E1D4;
+  --color-brand-border: #E2DDD2;
+  --color-brand-sage: #5A5A40;
+  --color-brand-sage-dark: #4A4A35;
+  --color-brand-charcoal: #33332D;
+  --color-brand-muted: #7A766A;
+  --color-brand-muted-light: #8C887D;
+}
